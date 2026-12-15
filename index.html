@@ -18,7 +18,7 @@
           photograph, made light enough to stand out; the barred owl's yellow bill (gold) when a photograph has no strong colour
    TYPE the same two faces as the artworks and writing pages: Syne (bold, wide) for names; Manrope for labels,
         and Manrope slanted for every Latin name
-   LAYOUT a white bar with Artworks / Writing / Birds; the tree left, pictures right. Sort the tree by taxonomy,
+   LAYOUT a white bar with Artworks / Birds; the tree left, pictures right. Sort the tree by taxonomy,
           by English name or by Latin name. Phone: one list; tap a species to open its photographs underneath */
 :root{--scheme:dark;--bg:#0a0a0b;--ink:#f3f3f0;--mute:#8f8f94;--line:#242427;--card:#141416;--acc:#f6c445;--ui:var(--ink);--ui-on:var(--bg);--bar:#f3f3f0;--bar-ink:#0a0a0b;--fdw:700;--fdx:normal;--k:1;--fsa:none;--fsad:none;--fsal:none;--zacc:var(--ui);--zon:var(--ui-on);--sep:color-mix(in srgb,var(--mute) 45%,var(--bg));--shadow:0 8px 28px rgba(0,0,0,.55);color-scheme:var(--scheme);--fd:Syne,'Helvetica Neue',Arial,sans-serif;--ft:Manrope,system-ui,-apple-system,sans-serif;--fl:var(--ft)}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:var(--scheme)}
@@ -203,7 +203,6 @@ button.rk:hover,button.rk:hover b{color:inherit}
 .brand{font-size:16px}
 .nav a{padding:0 11px}
 }
-@media(max-width:420px){.brand{font-size:0;font-size-adjust:none}.brand::before{content:"K. Zheng";font-size:16px;font-size-adjust:var(--fsad)}}
 @media(prefers-reduced-motion:reduce){.rise,.cover.enter .titles li,.cue .arr{animation:none}.card img{transition:none}.amb i{transition:none}}
 </style>
 </head>
@@ -212,7 +211,6 @@ button.rk:hover,button.rk:hover b{color:inherit}
   <a class="brand" href="./">Kingsley Zheng</a>
   <nav class="nav" aria-label="Sections">
     <a href="https://qunzh.github.io/artworks/">Artworks</a>
-    <a href="https://qunzh.github.io/writing/">Writing</a>
     <a href="./" aria-current="page">Birds</a>
   </nav>
 </header>
